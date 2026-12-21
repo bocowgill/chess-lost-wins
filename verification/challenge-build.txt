@@ -1,0 +1,7 @@
+⚠ [9047/9048] Replayed Challenge
+warning: Challenge.lean:692:8: declaration uses `sorry`
+warning: Challenge.lean:696:8: declaration uses `sorry`
+warning: Challenge.lean:699:8: declaration uses `sorry`
+warning: Challenge.lean:702:8: declaration uses `sorry`
+warning: Challenge.lean:705:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).

@@ -1,0 +1,176 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: A sharp maximum of 2,247 consecutive lost wins in chess
+  description: >
+    From a specified legally reachable orthodox chess history beginning
+    with the usual initial array and sixty half-moves, the maximum
+    number of further half-moves preserving liveness and all sixteen
+    men of each color at every decision point is 2,247. The same maximum
+    is attained when the side to move has a forced win at all 2,248
+    decision points. One sequence of four fixed mating instructions for
+    each color works under the board rules throughout the constructed
+    segment. The separate history-aware win theorem accounts for legal
+    draw claims and automatic draws. The sharp bound uses finite
+    pawn space and the automatic 75-move rule. At the final decision
+    point Black may claim a draw, deliver checkmate with Ne2 or cause
+    an automatic draw with Nh7, both quiet moves reaching the 150th
+    half-move. The result is conditional on the exact starting history
+    and the full-army constraint.
+  authors:
+  - Bo Cowgill
+  responsible_maintainers:
+  - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.CO
+  - cs.GT
+  - cs.LO
+  - cs.DM
+  - econ.TH
+  msc2020:
+  - 91A46
+  - 91A05
+  - 91A43
+  - 91A50
+  - 68Q60
+  - 05C57
+sources:
+- title: A sharp maximum of 2,247 consecutive lost wins in chess
+  authors:
+  - Bo Cowgill
+  type: original-proof
+  relationship: other
+  location: research-note.md and the W007 source hashes in source-provenance.json
+  note: Original W007 result, with exact presentation wrappers for the reachable history,
+    fixed mating move lists, extremal length and endpoint.
+- title: Is this the longest Chess game?
+  authors:
+  - Tom Murphy VII
+  type: paper
+  relationship: background
+  id: https://blog.mathieuacher.com/assets/longest.pdf
+  location: Sections 1 and 2, SIGBOVIK 2020
+  note: Previous long-game construction using reversible waiting moves and clock resets.
+- title: The longest possible chess game, and bounds on the number of possible chess games
+  authors:
+  - François Labelle
+  type: web post
+  relationship: background
+  id: https://www.wismuth.com/chess/longest-game.html
+  location: Length calculation
+  note: Prior pawn-move and capture accounting for clock resets and scheduling.
+- title: 4x4 Chess
+  authors:
+  - Kirill Kryukov
+  type: web post
+  relationship: background
+  id: https://kirill-kryukov.com/chess/4x4-chess/
+  location: Rules, Silverman's starting position
+  note: Known 4x4 board and short mating strategy. The original Silverman source was not located.
+- title: Repetition does not change the game-theoretic value of chess
+  authors:
+  - Mehmet Mars Seven
+  type: paper
+  relationship: background
+  id: https://kclpure.kcl.ac.uk/ws/portalfiles/portal/386663587/repetition-in-chess.pdf
+  location: Introduction and main theorem
+  note: Manuscript dated September 9, 2026, regarding repetition under winning strategies.
+- title: FIDE Laws of Chess (2023)
+  authors:
+  - FIDE
+  id: https://handbook.fide.com/chapter/e012023
+  type: rules
+  relationship: background
+  location: Articles 3, 5, 9.2, 9.3 and 9.6
+related_formalizations:
+- id: https://github.com/google-deepmind/formal-conjectures/pull/5216
+  relationship: builds-on
+  note: Uses chess definitions extracted at revision a570f2e4e3d46b70799ce468c28a3bb333984a13,
+    with statement comparison at 5ebc781ab34b862f202b996b41ee51fa8b4a2c1e.
+status:
+  scope: >
+    The fixed legal sixty-ply history and segments that retain sixteen pieces
+    of each color and remain live at all n+1 decision points. The forced-win
+    predicate quantifies over legal pure strategies of both players and their
+    finite outcome. The fixed instruction lists certify board-level mates and
+    the winning-strategy theorem handles actual history. The clock at the end
+    of the 2,247 counted moves is 149 and subsequent terminal moves are
+    outside the live segment. The statement leaves general start histories,
+    unrestricted chess game lengths, the initial array's value and priority
+    for individual mating moves outside its scope.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Quot.sound
+  - Classical.choice
+  main_results:
+  - declaration: Chess.Marathon.starting_point
+    file: ChessPerfectPlay/Chess5154/MarathonPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.Marathon.longest
+    file: ChessPerfectPlay/Chess5154/MarathonPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.Marathon.lost_wins
+    file: ChessPerfectPlay/Chess5154/MarathonPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.Marathon.fixed_plan
+    file: ChessPerfectPlay/Chess5154/MarathonPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+  - declaration: Chess.Marathon.end_choices
+    file: ChessPerfectPlay/Chess5154/MarathonPublication.lean
+    sorry_count: 0
+    axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+    comparator_config: comparator.json
+    literature_dependencies: []
+automation:
+  methods:
+  - method: agent
+    framework: OpenAI Codex
+    tool_setup: Codex was used to formalize the result, assemble exact public
+      statements, port Lean modules and independently replay the witness.
+  notes: The proof and source hashes, independent witness checks and axiom audit
+    are recorded in verification/REPORT.md.
+fidelity:
+  divergences: 131 pinned W007 modules with Lean 4.35 visibility, alias,
+    unique-instance naming, explicit recursor and unused-tactic compatibility updates. Two exact
+    presentation wrappers expose the starting history, sharp extremum, four
+    fixed move instructions and endpoint choices. The original PGN and compact
+    schedule are checked against one another. See source-provenance.json.
+review:
+  status: self-assessed
+  reviewers:
+  - OpenAI Codex (local self-assessment)
+  notes: Author review for this standalone entry has yet to be confirmed.
+acknowledgements: We credit David Silverman's chess variant as described by
+  Kirill Kryukov, prior long-game constructions, and the Formal Conjectures,
+  Lean and Mathlib contributors.

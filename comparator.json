@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Chess.Marathon.starting_point",
+    "Chess.Marathon.longest",
+    "Chess.Marathon.lost_wins",
+    "Chess.Marathon.fixed_plan",
+    "Chess.Marathon.end_choices"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

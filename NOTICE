@@ -1,0 +1,9 @@
+A sharp maximum of 2,247 consecutive lost wins in chess
+Copyright 2026 Bo Cowgill
+
+Distributed under Apache-2.0. The Chess5154/Frozen.lean module preserves
+the Formal Conjectures Authors' copyright notice. The proof and replay
+use the original W007 research sources with pinned hashes and Lean 4.35
+compatibility changes. The interactive HTML and PGN are original
+research witness artifacts. We credit Silverman's board as described
+by Kirill Kryukov and earlier longest-game work in novelty-audit.md.

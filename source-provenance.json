@@ -1,0 +1,832 @@
+{
+  "w007_manifest_sha256": "e012ebbd12f246ea85333bbeed6fef4a44e76593ef843d694d640efb60fe1fec",
+  "files": [
+    {
+      "path": "ChessPerfectPlay/Chess5154/Adaptive.lean",
+      "original_sha256": "3aa0284c209e09658d65e2da3d12c98d9cf5c2ecd5982bcf3eb8af3514288c42",
+      "ported_sha256": "5a4a4a5e403e90ec3e1a9205f1941cd04f8164b64d8834cc21e2f930fa6f9185",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Arena.lean",
+      "original_sha256": "0fe23ddee6a7ec547adaf8b0899f9f1a79f28a3bbc14eaa57b901e263502370c",
+      "ported_sha256": "46cbcfa03f5988c377f9c9aafc230436652be7886d01411d07af06f77aee7e1d",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Attrition.lean",
+      "original_sha256": "84bef64868e19bb25e8db28237eaf757fa379c8bbcccd235661d522a58e763b9",
+      "ported_sha256": "bb82466c1bf568ab2d36bd4bf794737fe1e9db17c625fe0bd3229ae7c557ac25",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Battery.lean",
+      "original_sha256": "afab41acbb7796aa8663a31cb7c36b2d165ba6f3a9181141001be4275163d452",
+      "ported_sha256": "e94e7e6c1ba7ea126ab75355e493e60afae485dc64f82a4a6effea6cdf7d2e58",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/BitState.lean",
+      "original_sha256": "0fb000c44d8fd723843e3b108bfa303304d1053dd66422887afed3cfc841ddad",
+      "ported_sha256": "5154d60f10485c8e118ad27eb94de5f2cb63b095a0138587151b4b731fd0af4b",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Bits.lean",
+      "original_sha256": "626931f500c22fc309b1fde0e238a153d25f323ddf63ceb12d2f510cf4a830c8",
+      "ported_sha256": "5e3d055c4a8a1cf77a7589e0e9ad510517dacad79cf0573f0cd64c6fba9c913c",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Blind.lean",
+      "original_sha256": "19bb8ee162b1b169d541520f33f45762a7b63e80ebe7501d1ed31f01a674dc93",
+      "ported_sha256": "f04d5717db417e3796d62289d59d2b8ade07e7a8327ee6904c4d5e1f48e5a312",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Census.lean",
+      "original_sha256": "a940281fc9dc22af1bfd98f3997c5312397cb4313928c92ac486aa75a6a0385e",
+      "ported_sha256": "ed5c1b9c9144848cab9c02327564c7c5d581d813972e95e2b5cf8b23b9f82673",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/CheckPatrol.lean",
+      "original_sha256": "04d960188d536cac6c237b9dc9c834c54b611a82b3baf791fce0b393853fbbf0",
+      "ported_sha256": "05ba2cca60582ddfb97d4252850763826545e3f847836929a759a530a2352d9e",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Choice.lean",
+      "original_sha256": "dbd225d55f983ea39be237f4c6495219015df66a0a74ab4fd38a31b8bc336c1c",
+      "ported_sha256": "661d8f60d0bbfd27824b7f854c5707e3c2b425b8a240270eff810ba62b1a81c2",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Collision.lean",
+      "original_sha256": "9e2ccaf89f630a00a7dbe1790bace149b9a9ba3334f7942d68c40ae99e0ef7b3",
+      "ported_sha256": "889657090c350f2444ad8033af11b2d60877f61d672fc778d93ca0383bfe6d48",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Contact.lean",
+      "original_sha256": "3037d623142ff6594910ee770eb1c5fb7656db16f1ad8d9183392261a5b50f6b",
+      "ported_sha256": "c8928a4e0bef05b3af8ceae7bbfd9e7aa4575dc8e5fa1bdb00668c6674de9b39",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Continuation.lean",
+      "original_sha256": "97a3b989b39452b07df197d5684682013bdafc5667d5bcbc34e373fb110c385d",
+      "ported_sha256": "86cb475f27fb0e91e0a1634604c405ef6da3b6cf147414485acabf0deb7ca605",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/CornerAttack.lean",
+      "original_sha256": "fa024c54843a05e8b1d07cc5236a18266ba65c2a114547d12ea24c2ca6f4a7ad",
+      "ported_sha256": "b2de3c4fc83be34c59953baf90c4898106b3dde0671055ae1457f6e97745c199",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Crosstable.lean",
+      "original_sha256": "47604accd12797fcb29317ecb48792700afa136b1682a4d3c1a6074ca96f43ef",
+      "ported_sha256": "55fbba82833dd3be68cae9fbcf221bba6657dcb402121c932bc7546ef1dc5bc1",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/CutPlan.lean",
+      "original_sha256": "4eb928a3164b807cc72134e5f2dec20ca13f0d5fc635a309e2db1e46c7241e15",
+      "ported_sha256": "f7ad74c143a6b8bf9501be89fab5947af32b61cd665395dfdba3af1841049202",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Deadline.lean",
+      "original_sha256": "8fcd2e6715997a530a4f9a489f9efd9bfb6fe92a5f0d328233c53e2d9209e691",
+      "ported_sha256": "de21a2d8261579cdd067ed2ccd9dd90d477bdb3ba38af9b9c4deef078fda89ac",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Deployment.lean",
+      "original_sha256": "e82eaf2a88722b18b8411a63fb58f6d19767227b3362b04d89a738f0d70c467f",
+      "ported_sha256": "2211a429a848e9b751a32a6e2e7e78bed7334b8a66af9f0e329960604dc9366b",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Duel.lean",
+      "original_sha256": "199b7561b48061afc43b56626f7697f0f2e3730a96bcac420bbf97371c3536f2",
+      "ported_sha256": "e4e59d7745801d446058327693c81f6a9123876b902fcda54c6e65fb6adfcc95",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/DuelEnd.lean",
+      "original_sha256": "8ba34657b48f4c8c437ead124760063ec8f1ae0c2f55e9053aff283c697dac38",
+      "ported_sha256": "152381a9b079e59d565693026ac58660e1ec9776c1af25335d4a15c4f8199752",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/DuelPath.lean",
+      "original_sha256": "efb4601c215e8e833c3212d35a785566b59c95bc688930094fdac0d0875a6724",
+      "ported_sha256": "b31225e22cdd17350bdaa465cd6f6d51a7d040f5a8ecc49b7bce5e97eae309c6",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/DuelStart.lean",
+      "original_sha256": "3daac1bfcbaeea68762be78060d0789efed057c784c00582c1e1e7c8d167c8ac",
+      "ported_sha256": "b9c0afbdf71dd3e23cc68185e94b6553f4f7041b2c66fb1b8e75b09ee524ee1a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/EarlyFrame.lean",
+      "original_sha256": "a1d04ac4fff363dced9724aeb4f03db2309be1bb1d4a4521b85902869e3bfd40",
+      "ported_sha256": "0d6adba41f04fa054421bfa2942acdca7a11870077871d7b8f8d4ff621f9ad5f",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Entitlement.lean",
+      "original_sha256": "35756c6362ad9906da3ce4259eacf8e0cf5faa9b21a066767317a229aed83689",
+      "ported_sha256": "2f740d2700a3e54053cd20f66117e4e0853a6d433d5afc214c98ee5760d1a78a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Exchange.lean",
+      "original_sha256": "51c2678f22a58dadaa61cdf4045a4c68f38c979cd06c1c683e294adf0f43b8a1",
+      "ported_sha256": "b64ecaae14dc2e57672ad61b0aa5ec1e5f8e52cdef4b9e2ae7af0c0cbf1ffb75",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/ExchangePlan.lean",
+      "original_sha256": "83d20394ac019f97b69441fff919cb42bfab25fec1522734120392ad9adc3a96",
+      "ported_sha256": "a5fac912c70e701b8b41318bd4fbbc69715636c686587753ff51755b8f7ef8ce",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/ExtraOption.lean",
+      "original_sha256": "4568080eaa13439151d3bf94e4582da2e89373f677a87d9384865b2b05defe7b",
+      "ported_sha256": "ed42fe3494a403ac3c245eb7d3f113938e30804db438da919e8dfa40de3c2073",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/FinalClock.lean",
+      "original_sha256": "1dcf95e3b3ab821347c8c7c4b7af4ed6b7b4027949ea6587a5557d5c4cd9790b",
+      "ported_sha256": "3112645692aa8d48b25d4d8b9d3cad90751f51c6849056042f2f208df0b23d50",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/FirstContact.lean",
+      "original_sha256": "b3b87b21356ea9c8f3b174d53fc811df45878507b67c20c39d44e0d435c332fc",
+      "ported_sha256": "f2135b1e524f29e70237e9e901f591ecf96acbd210eca9e639c7c037b5ba7161",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/FirstLoss.lean",
+      "original_sha256": "41f63ebaf063cec076864039952c4047c569cc2b2741fca44ad33bdd1e2740ed",
+      "ported_sha256": "550db23fec5480ecab613a6fcd5a3857bf553166f460f1973859c2a85c11fd9a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Formation.lean",
+      "original_sha256": "eedcf794fcd3c2aea7d56b6f7cb829e3edb2c3d1a0b551b8ec3a437737ac243b",
+      "ported_sha256": "d1eb7cefe76bc46353f6ac83b278cb7435045a2c3aa04aa371f9d3c55a85579a",
+      "method": "module visibility and deprecated aliases; uniquely name four formerly private instances"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Frozen.lean",
+      "original_sha256": "8a8e517f2b2a8c8e42617424cd14e309b724deb154e1e7bfd45969414826e956",
+      "ported_sha256": "5fcbce62f999668e09bdbb38167bb57f2de85e8598c5ad8b71ddd3d144301237",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/GuardMove.lean",
+      "original_sha256": "8ec47f27e3057fe64b626db6d016c513cd8de8f87d2ff019f82c889f7a02e534",
+      "ported_sha256": "df02d460dd52226fe079c2cca689641b15079822560095a2ef1deed753814756",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/HalfMove.lean",
+      "original_sha256": "23ec5cc58d87302f98fae095e5bf6ea03d9c37bf66c7079b9d08bce4c23649e9",
+      "ported_sha256": "ded1e57659e98ac82c09dceedfdb4939e5ab5838bbc5c6c7c54e6b1a64b1346a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Inaccessible.lean",
+      "original_sha256": "2ceb7415aa6aa690744f313630815354adcd5abcca2cdce1ac38c7ff6bbab24a",
+      "ported_sha256": "4d2c6b217b2381c94ccba991fac2729f2944fcb5c6e4a1db45a2f5f37d7b24ec",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/JoinBoard.lean",
+      "original_sha256": "b501b1f71d324c46ce4b7b086106ba7405b73b0128575ecb48454b80ddfa2aff",
+      "ported_sha256": "71e02b1271666bb916e59847a175438c8869f2475893fd8729d0d02d969e810b",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/JoinPawn.lean",
+      "original_sha256": "61c352ce7369b0ca39f08bc78f8bc6b8502e6032ae149bb16f30f76bb05e5e04",
+      "ported_sha256": "b27ef21282d5a83140bb18e665d87d73c2953aef4994430078dd8d806796f2f3",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/JoinSource.lean",
+      "original_sha256": "6d1eb4bd94da12d71500a27f763cbd3d83265f91a40a67fbf045ffabce211b5a",
+      "ported_sha256": "b8fa7125290ab0ed170460e3c1b80e3b23d6d3a2358058dc869c8541085a791a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/JoinTarget.lean",
+      "original_sha256": "cc04f88e14fe65f9f8e749c56bb40dbd28b713799d6e4d6f92c1a1d5a190577c",
+      "ported_sha256": "0d75800d1573194baf14cc77b255db41ccd84592ce063606acd1a4cfaaada3b4",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Key.lean",
+      "original_sha256": "16c6256c06682b589caac7b3dd5c65b1dd64255dca59fee1b75f30de1063c002",
+      "ported_sha256": "f5611b9c67a80101e6da711e79160c9166fa805e911b209a5209225ed4475c63",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/KnightTempo.lean",
+      "original_sha256": "19350cd9aab432ab5996fd39213b767b56ccb890233e245b23d6fe80532b244e",
+      "ported_sha256": "f0ea19426073303a43fd23b7f1d7f3b9daf7815a552ab80da49e979b3b2b0e42",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/LiftMove.lean",
+      "original_sha256": "98cfa4bf9852bcdd8e204b86d92c3f124931a9d4fc1247efc199987b29f42ff6",
+      "ported_sha256": "89dc8e84f2d70e0ff7fa03f59efeeff091e215d471fe60b344aee811d4c6924a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Line.lean",
+      "original_sha256": "7ab4bdfc4d4e74430c9310d7c2b9a4b258f0667d5d11271a1ad5394b21d5a006",
+      "ported_sha256": "2efd4a645eed1ae1defcdef2180c803a083548e148576a3256718ef9a738961f",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/LongTrace.lean",
+      "original_sha256": "f6bcf5299621f6e9de6424b8867f7c70b64349f7d1aee330517dd1638030eddf",
+      "ported_sha256": "53ecc0cd1f9e0c00598080fa9aab6eb332619bbc519aa3f528c733de3df5d2ff",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Marathon.lean",
+      "original_sha256": "6bbbcdcb51d7d129b8787b60609e43e23eb2db68e2bdd29356948825567f8b1c",
+      "ported_sha256": "30cea1d59748ed191ce60e18b6b535f412ca7cbeb898affb4a074b9a24ab7e8f",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MarathonFinish.lean",
+      "original_sha256": "20f6c17fa2fcc53cfc4c57bc32a9a6f49139ad3b855372897234a7d44c32b612",
+      "ported_sha256": "6b6f4e67a4912b9eec3e0db63882fe99735c77b00c6b08fbdae000d8c39f6b7f",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Marker.lean",
+      "original_sha256": "6434ed68f26d01e5eab96c7c808094b2ace8d19c29bbc9bbda04d6b3ab33ecbc",
+      "ported_sha256": "2aa5a641c387adf9fda663bfaf0ea34bdb459a3c21c04ff5a587298b09d4c7fb",
+      "method": "module visibility and deprecated aliases; remove unused contradiction alternative"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Mask.lean",
+      "original_sha256": "9cc90940c0f2f9df6244bfeac453322705eea42b080cb5c696b075b528315a32",
+      "ported_sha256": "7eaa12e3a7191d25a90e7c33a698d0b75b7848a526d87345df8c6ed481c5febf",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Median.lean",
+      "original_sha256": "4d601c655afa43a643fac1f962c5bd4a5e2e7caa585917c53989163e3153b94b",
+      "ported_sha256": "c770fe19ad65659e57ecc875280aeb9a362ba61b5c1c220eb49995a7fea7368c",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Mirror.lean",
+      "original_sha256": "06dc761db8cd0c4720fbc2a0189a2127d2fc90f7281cdda0924fac3c11e77abe",
+      "ported_sha256": "061633a78ba5678fdc9411844eb51f658e13cac67eb7e164237c33347337b3ea",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MirrorMoves.lean",
+      "original_sha256": "69f5133f0bdd72c4b1c58e861b71d68099e213bb7e7373c05fe13ac8cdd78be8",
+      "ported_sha256": "a402d652b4cc8278f36f7b78391472589ef2b4cbd6614db3d8b06c2129323834",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MirrorPlay.lean",
+      "original_sha256": "d4038daa59f434a6c4fef36676d168e26534a0ebcaa9aa6681ccaa54d77825d2",
+      "ported_sha256": "8966398242cf9b69b4ab23aebe6e091b5717d3dbc07833ef622725b930048e5d",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MissingKey.lean",
+      "original_sha256": "9259aa2c4a4c12bbce72415edecaf12065cebcb49e34b9b83c476f89eb820b04",
+      "ported_sha256": "18e30cfb21b5937fc34ef1051506ee29fdcc3f5dec0f8979ac0fac94e825dfd1",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Moves.lean",
+      "original_sha256": "5da6bb144cd1abb1e4d84fa76a182bdab01f467e1aff83f8273b5fb24df46ac0",
+      "ported_sha256": "6036476a4627f3ce6719e1ca89d819518b21809aabe7396a21589571045314b0",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MutualLoss.lean",
+      "original_sha256": "ad2be8eaea411dac39c1aab7c8df7e23930a0c5027319f49b08715ca770b7938",
+      "ported_sha256": "b568c22f68f6bb68364c40e5a5a57361d48c3d26b018490203a821aa6ba64bd8",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Opening.lean",
+      "original_sha256": "4f535ea1fbeff13e53a9fb54e5d286942b057830e8c0c9cd4dd3fdba87d2662f",
+      "ported_sha256": "da5a027782c7e15ed027665d5c8bf091252ff2a6f2f6af74c4e33df0cd131826",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/OpeningCycle.lean",
+      "original_sha256": "e22b68ba872f1ac7103aa8a79e024194d3b0f7bdd2b4ebff777cd85a619020ea",
+      "ported_sha256": "50d37697e3d610da287ba967e9308f549d408e2c3da1cd13cb386ae597a9a133",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Optimal.lean",
+      "original_sha256": "53607b283826301a4931d526e07e5fd126ba69888e1b0c6820a00e43e2983ebe",
+      "ported_sha256": "929e6be2af8812665395c5d2ee865bb2bc87f19ec01a8875622d04902231723a",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Orbit.lean",
+      "original_sha256": "0d5d0a6be265acd4d01540085c68c5d485625fc20560f84d32da40a81fc141ca",
+      "ported_sha256": "574c0d523c61f947389f5676771b4e5495cacd817db116018824184017aa944c",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Pack.lean",
+      "original_sha256": "1b1c4b7962b5bad7305f3266bc6a10625334ea5c53ee8728493f96e1d17b978d",
+      "ported_sha256": "8b390d9799f62d73a753302c2830374d0faae856b434cca4868c5e312215240a",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Packing.lean",
+      "original_sha256": "99c8a4083d809cad1158689512f7a427290ffadccf4756c6a494a3c04ddce738",
+      "ported_sha256": "de1d72aa20edb5af4cd958540587c025a40250589d037531e2ca5cf09c6f7d7c",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Pass.lean",
+      "original_sha256": "9723306ef4f7318ff950591b5b7dd75ff72522b43eae2b9365762b17db6a0429",
+      "ported_sha256": "6d940b579fcce6ea3451839ca6b11319fcfb440aa5c448b3fc65b1b2b3833a84",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Patrol.lean",
+      "original_sha256": "0c392947d21993a40c7a702c8d2733e145286cf597215e57bc0eec5f39060534",
+      "ported_sha256": "cb3d57027b1727310290577894d6f13a5e6b49236a267b667741965732130fcb",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/PawnClock.lean",
+      "original_sha256": "f14f9736981d88f07211eabfd0be8a7a720552028161e341626533e79cb3f560",
+      "ported_sha256": "5ca60c5d900ec4f9dd7827a92843a669c5c2b8e2d87b60afa881d546841a9ebf",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/PawnSpace.lean",
+      "original_sha256": "0042d59f64ecb1027e98377a4fdb2459c99e129192b6a8755071c6e8f1680a5c",
+      "ported_sha256": "decc848c47f8333126023042bb8480cabbdb74d49d6e43ee34c0a509c732e6e2",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Play.lean",
+      "original_sha256": "e5e7219bdc118ec6e88be85586dd8751e9cfcbb77de42c54f74d81c1e0501a57",
+      "ported_sha256": "b6c2903436dafac5b7eebd5a615900c947d1b490e27f9dddc303fb9faeeefbf0",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Policy.lean",
+      "original_sha256": "a4e89c66068173287a033e527100338f465ebcab55f56d3c8435d274052f4f4a",
+      "ported_sha256": "e6c4059d6132789589e61078a5429e6c7609cb733e448fbfbeb922b52adf59d9",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Prefix.lean",
+      "original_sha256": "3547338df518f069a0a7afffc1e35590cca6f189c00cb875be9aa26c16efbb4a",
+      "ported_sha256": "4979a05c960c4ab86b4485b359994e3bb9a8000807f2a8f7120ad5140dce0f7b",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Progress.lean",
+      "original_sha256": "105b19184eeadff4e36e375542f83b7eb7fe669d2ad0698882e410a7a2d8dfe7",
+      "ported_sha256": "6f8a8ed4a0ea2c5d0e54aecff9be7d256cf2312772ff9fea095a426309250209",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Race.lean",
+      "original_sha256": "b3c2646bf0c75557ee7ef939a50bf763b9b08ceb3e3e0a63e3422827e3c12054",
+      "ported_sha256": "cf80756b595ec18fae3e4869d7f45cd138499894b1dec94d4dbbfa77a044f902",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/ReadMove.lean",
+      "original_sha256": "4796117230a5d343c4dad5759962251bd53d609857946430fe35adf514221b76",
+      "ported_sha256": "3642cf7997baa5d807c97879ee90384dfba1e3a2f1193f74b629dfcce60297ac",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Recall.lean",
+      "original_sha256": "2c21d2a13680df1db3091fd2a52198175af8aa2a19e5c5ab6682d4b3f056792a",
+      "ported_sha256": "f0fa3f8df454a7a8869cb4ce4e84808dd4b84f46e277e3c9186df50513713281",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Recapture.lean",
+      "original_sha256": "b6e3b42db191e73112b85bc83b9576d2d53879bc7995c4c6e030f29e5a185a87",
+      "ported_sha256": "18cd409fc0ed7d59ed3d46b94b139e58ca9256df5abcb033f71d29d59f21043d",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Recovery.lean",
+      "original_sha256": "5593083de2b9ef804eded3f541fc0f32e8f9618e0f204f0962230c6ce618bca7",
+      "ported_sha256": "4a1038de1722516a0713533d57dfda3731c356157a0217a7c5c3d6c56e4fb2b1",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Reduction.lean",
+      "original_sha256": "705bc4262c46c71fed890454c08a3decaee10b6f7cda4b289bfe69f8bdf97c93",
+      "ported_sha256": "68574e45784ee8dbf8774a9b88ba3f6790cd40b2ed6439680f0b4a1724f885c7",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Reflect.lean",
+      "original_sha256": "cbc77856b40b32be6a1436b83018ce2b17e2768157a25614fd1f2ac2ecdb9bbb",
+      "ported_sha256": "f0049c811c19b7c3026ed4748e3dfb85e8e28c7261f05a773256fe2c5c253977",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Rejoin.lean",
+      "original_sha256": "665c354fd5d5217a10d9d5b221d944b25ec8016d2190de9d84ced145cd847a40",
+      "ported_sha256": "a8114d852cf20980fb401ffd6fbf80d636bc44e9370b39023f42cfdbb1ed21b8",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Relay.lean",
+      "original_sha256": "5ebdb79731a8dab55ed15c7bb4e2ea67e01bbef562bd878d4b0e0845b6a7af1e",
+      "ported_sha256": "80be87df02755a779b9378f3d662d7618fb37d1ca81a9607f701cab352795a56",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/RelayLine.lean",
+      "original_sha256": "e7cf1ef611a2205f839882e6c4486cec627f069dcc87bb0dd50c905fc579d787",
+      "ported_sha256": "fd1a8b6cb0d3d02b8d809f9ff50d5f0ce83bfbce5b604c788a312801e1f143e5",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/RelayOpening.lean",
+      "original_sha256": "ea066eff3c10713e7ec699c6868503368dc1cf52e659cd2ec9260ae035651153",
+      "ported_sha256": "0c221a59ad8f12d3ce5ea281435aec97de1d736887e177aeaa54b80a037cfe56",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Replies.lean",
+      "original_sha256": "8e756d17d6380b3bfbdd380752008091c1f352de29d69cc4bcbfe524b08c985c",
+      "ported_sha256": "cc734202a3c0e8e46deff8e86e31d5b7c577aa6d033a17be3a0d343dc0a8a815",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/ReplyPair.lean",
+      "original_sha256": "c46ed14c2e57dc0b73d3ea854f88940748ef4ba3341bdcdc68036f33f92f3a7c",
+      "ported_sha256": "f49ceb4cfda58a42572663346a79cca754ba44c5c2aec2f7b558294417aba53a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Reset.lean",
+      "original_sha256": "ba71784972981ff8902b8a99fb8702082795910180a1415d6702a3fce72357d1",
+      "ported_sha256": "4f849d85e4397675544692816b135265ff48c5ec514e3c0cde8ed8dd4e18d482",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/RookRight.lean",
+      "original_sha256": "60d6ea727146efdc196b4b9826d3608ea4b4e98c3e63255932a9dbb0db545862",
+      "ported_sha256": "9ed6dca1f7e12ef0acd1cf1a8af3832962a9980783fe1d94b0bfb29f2590c235",
+      "method": "module visibility and deprecated aliases; remove unused contradiction alternative"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Roster.lean",
+      "original_sha256": "816eb5e9026ba178e088460a2ba722c79feed6d7fedd171a6d083fb90aa95669",
+      "ported_sha256": "2d73613028a91adf0671b27af1ad8067fd0337d005868e94000198cc82190417",
+      "method": "module visibility and deprecated aliases; explicit Option.casesOn for declaration fidelity"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SameHalf.lean",
+      "original_sha256": "dba660fcf87f2711f969734b2c922e4e4042824596485a52763b3bf8500d6a12",
+      "ported_sha256": "43bdab0cc936eb4b5db6079587e6e7ca0870d19577b8e2f681a3a9c857a2906f",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Sanctuary.lean",
+      "original_sha256": "4d0d71a6019de2d0df29c7452f01926045838c317b46b67c4d6e7e01676767bb",
+      "ported_sha256": "35a5f80f9fa29210fdb887639ad857fec8a4e7a5ae70def7e3662774b2ef0a23",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Score.lean",
+      "original_sha256": "ec72b1f76c77ac1c3b1f5170b8140ab61b8548c60a29a3841c2d5360436f212f",
+      "ported_sha256": "80d2c0f99a926b81905e0a473c86b194d8a4aacdc48f9683def33291c7e66c7a",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Search.lean",
+      "original_sha256": "7d1fa363a95be7ceca04e1665b6e573c026cc8999d473e024a7b4fbb507fca2a",
+      "ported_sha256": "d31bb7c2521f6201298af4c45279f2616d055e43b57d6a266f2244592f98dc4f",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Shadow.lean",
+      "original_sha256": "8186af88f594018afd3a755de7ee3c1a39d2d568f6e666f580eb69ecb8305076",
+      "ported_sha256": "8cecfdeffdefd7d5a213d3c9cba12395c8809577c8b16232b7eee066dbc034fb",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Shelter.lean",
+      "original_sha256": "98164fa17bb3160317d5e33d4820190e0c11b7efbf514152ff67b5c61626e210",
+      "ported_sha256": "dd03942c31764f73aebbb048378e8ba5823d8ab300843a06c1149dc4e9543d9b",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Shortest.lean",
+      "original_sha256": "fad1ee9c69cd74a02476df4332f5a536d67968dd19bd45ad4d60ad3dc7a8b083",
+      "ported_sha256": "1592135fef3549e87d3e204e302fe5466889256b076b549fb1d0650d433845fd",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Sidestep.lean",
+      "original_sha256": "1b17b59c25d201c91f0205fef2b8d983edbcbd4413bf7be49417d8d6c2be5899",
+      "ported_sha256": "3cebb2eb6cff36f1f889de9483d4eb4f37c86371dd4026e395e36cc9209ba3d5",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Silver.lean",
+      "original_sha256": "d177850036f05a8ec32e692ea21b698c18f047348e7da2467b5761dce8db96f0",
+      "ported_sha256": "b739206f84a20d143792f631fc80a2d6372bd6e8050177176ce982a96e2ebcd2",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SilverCheck.lean",
+      "original_sha256": "bf5e9f9c82be253e2b9f7ab16af07050c2afde1fb8864f9275a1893e7abeddf3",
+      "ported_sha256": "de0a9f52b80c009ba09b207735b2c8489c616bbe4511cca373ea8290274f3f6c",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SilverFrame.lean",
+      "original_sha256": "6c8e8708fe5f362ddf5ded52a8ef29f061cbaddfa660e5a9e7281f6bc0c6f9d3",
+      "ported_sha256": "4a0c1c732b6f48809cf94a8c53c433d3aacf9566b142aeb43bea144c6284e78c",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SilverKing.lean",
+      "original_sha256": "8e0ced940659d274c63f958bd80f2cadb9e3e38cf08e1c1964be5bd068f3d76c",
+      "ported_sha256": "a788201f4d3ad9c1182132744cc0abda454e07468917b1e41c1d8f6560678388",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SmallBoard.lean",
+      "original_sha256": "ada2af0ce7ed78f6cbf8e5c20f1981ae530e4bd177dffd0405ce5af948971ebd",
+      "ported_sha256": "7a90d08f22888db1148d0d248bdb1ed002f9445c56966fafd5af71bdefcc127b",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SmallMate.lean",
+      "original_sha256": "0315f254344ee868cb7b9daf156ca290c4dc0bd56c78f3dbadf13fd3e1d6034d",
+      "ported_sha256": "2555164924b5e72bb4e5e0fc7c89f468de4d5d5c9f167bf3d85d500c9403bf61",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SmallMoves.lean",
+      "original_sha256": "48f44607694e52dfa4e71c8fe95ab4c7b48382fb1ebf568c615e76b9fda27d3a",
+      "ported_sha256": "f1500b5e26a0cadce55bdc7b68b2e21215fc350133e8326bfb258e614c2678fd",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SmallSafety.lean",
+      "original_sha256": "9c288a3b0cf84ef55882ce3d67ca17644906b3b94fd1bbe8dc5b212121595dce",
+      "ported_sha256": "7dd9216771e472861e1ba9b6d75bf5f073efbd29f63ce1bd8a433a524c0eeb12",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/SmallScript.lean",
+      "original_sha256": "bd03e228c9cb943d2fe0c7680629341631f0fe013ea207a957bc581cc71de9ee",
+      "ported_sha256": "fe5542bcf20328c108ff33a91f387ddd655c7de568260ed6000631c6e52fd0aa",
+      "method": "prior port: gardner-defense-correction"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Spacing.lean",
+      "original_sha256": "5c8386006eb65180ba22d3097ea4e4a46a81a0965a4251a55a05bbcc8a4aa830",
+      "ported_sha256": "c09be6db21db324c8fa73aad888924b79e85d57aa29bc769539f4cce4c28a1f9",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Stamp.lean",
+      "original_sha256": "8b6fe5f551a3dd52f51f69829376a3f6cd7d17ce1e5f730a7266dd464711eade",
+      "ported_sha256": "3ec7996c80fadd02879b59273868cc0767db77a68db111b9abeb18b3a7b9a67f",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Sustain.lean",
+      "original_sha256": "06391ae97cf3fcac58584cf00bcc44c02c37a06569ba838e108d02d64e0ec23d",
+      "ported_sha256": "76c9537a435a7b8889501c9fa58e3fa670f89993876bf812a9bfe7f5c63d8221",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Switches.lean",
+      "original_sha256": "c4606eaec9c10b059dde38ba3eaefa07459062e3a6afc9aaa0551f15efc1b4bf",
+      "ported_sha256": "4006bd3976a8f2cecf722882ad12ec574943bc0b8afc106253f3e4b9872a63c6",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Synchronize.lean",
+      "original_sha256": "a75248005a6f0055349d9228919fb3951d47deb3c7147cd9cdd2638c8039d324",
+      "ported_sha256": "614eee254d0d01c75de70a0cc6588b300cb7a65cd5254f1cdafbfdd7a9a1b7a2",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Table.lean",
+      "original_sha256": "dd649e952e221b774bb760f90cb9dbe446c37a629adde1285868b1a2adb71212",
+      "ported_sha256": "65ab12074422ba9e38c55ec43c4a6f580c01f828292af9484ac91d37bcd42b6d",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Tandem.lean",
+      "original_sha256": "53c1dc1c42a8cc9b6421b4295c595c43a8d44ff82cc8c2d3f01007a8874d5f84",
+      "ported_sha256": "121eff0449e14fa6af47cf32b84f5799deded1ecfd5c71cb3c77901ccf7f6501",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Tempo.lean",
+      "original_sha256": "de2ad8f113e1490f4644ec38c6aa5a93b9df86a074307100f33f3313bfa9be22",
+      "ported_sha256": "e1de6f3b60fd042302c92b41855557002ed0e5097cc32483e709ad63e07582ee",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Threat.lean",
+      "original_sha256": "d5335bcbceeea0df760bbc1178c9d532d90c9b20751f225798c1932d9fb38148",
+      "ported_sha256": "64f9464f62c70551336aaeff1d2226c18c3fa77986afa480caa4d785b6a5e273",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Timing.lean",
+      "original_sha256": "a5f9d6a8afbe01cd3c4fef62aeb4f169d46159c5ea2f1cb6786253c3c35ae576",
+      "ported_sha256": "9b70b8d1273a9dfe4c92fa9dd86b3450c3e16e417befd7d929ae01ec743c8e7d",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Uniform.lean",
+      "original_sha256": "d2723c1e126ef99884b6844f55c4f725e6cf47c3b70ddd81ce2f0d4cb65ee442",
+      "ported_sha256": "bdef995a0be434a5b1bebe4d10ddbfc4718868eee1e3f3dae8ff7a39f52ab0fc",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Universal.lean",
+      "original_sha256": "5f98ed6d47d776f5cc1ea125f5731db7964c3898af9ca3475d4974cc432d16b9",
+      "ported_sha256": "e98283dd15ec0720823e5f515f00b4a19cb4a681666b66bb7344e40074a5a6a9",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Vacated.lean",
+      "original_sha256": "d3063fa5dbbab945d85a5cfc0eecff5b8c5dda09b240ee9b490a503801d14a0e",
+      "ported_sha256": "ba3845f3cc4db9b8b37a0020c95065cbadb8a6bf978431a68c4a1ad473bfb2a4",
+      "method": "module visibility and deprecated aliases; remove unused contradiction alternative"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WaitingSide.lean",
+      "original_sha256": "e9d1700cf85052ffc91d8311e92f8009c80f6c85de00114c8cd115ff46e28bfa",
+      "ported_sha256": "d5cb7d0698846899fd6647fa390de9bf701aed9a47f5d6a172dfced3276112db",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Watch.lean",
+      "original_sha256": "e58c07662613d07cb3d2bc68a733442db9ef791e2ff20e4d8692a0ea97e5e8bc",
+      "ported_sha256": "7ea462c37fb314088cb6fc8a3c3c97f1053843b8e28c85631aa7f5ca738680da",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Window.lean",
+      "original_sha256": "9a11898c2f33fabb3136d5a146d8e8bc89c8e26921a6bc15a89d594e13d84c16",
+      "ported_sha256": "07c9ab4ca3f8609502e968f879439557000d92d1472b70585cf6b7bbd6195eed",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingBlocks.lean",
+      "original_sha256": "d0ab41b82af25e07ce9b3321e85ac360b519f642ca435c18d1ca654950b49e9c",
+      "ported_sha256": "cccaed9ce61b98b32b88efa61d46027e9e9bff2bbe9ced5813a29fd53b66f8cd",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingCheck.lean",
+      "original_sha256": "50aa1fedc0baaeda700a33ffb9ef3378547002a932737242c17429fcd9537d38",
+      "ported_sha256": "9331054b14d0db14863a23b0e1c39019d2a3532d446c835e22279122758762db",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingCore.lean",
+      "original_sha256": "4372182352924512a076d1630b447354af4842c17311c22878894b2e4aa8d985",
+      "ported_sha256": "20d68290ecc8c1a5a61d09e48c7256f780f16ac502ee596a01891f820f39a8bc",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingFrame.lean",
+      "original_sha256": "ef3a322b3e0dfaad3759dd37ec5ba07410c4a7dc2066e037d06a709839efc968",
+      "ported_sha256": "9ad6bd43c1316a2b1edb55de612604eb9c361494f906a87905ca63268ef92758",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingFresh.lean",
+      "original_sha256": "43f6bb196de53cd52ec472dca4a5d08e18b735d5c45d3bdbf527c6a68e902b61",
+      "ported_sha256": "1bb28548b01ad0c215cccf33384ee15dafaf7c842e44170b357d717df4576549",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingMotion.lean",
+      "original_sha256": "c47bb5818f0e016925f7c435bef5ceb2e18070dbf761e047154f3ad20e7e83de",
+      "ported_sha256": "c9421ca078176e18336c360bf184746ce9bc3caec049b47d2d32a30b3e836d26",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingPlay.lean",
+      "original_sha256": "61f072e010536f8f0657013a39a29129fab646a19c0aa825e81932c73a82ff0c",
+      "ported_sha256": "d882fe92c132c80ca646e2d778ec0504ef35bad8f9ef344cb994a72b6b4f0d5a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingProgram.lean",
+      "original_sha256": "434d52bf0a6e1ab1650c317e6007852ef41021e0d029a890cf43e67c10d6e6ab",
+      "ported_sha256": "a88df2aeb5fc4ef3eb4a6d9efcefc6ab5c9a657f521b0b00bc4eb4c898438a3b",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingRegisters.lean",
+      "original_sha256": "5b31d42b33ac0dc2e38e64335c54ca9a1dab6e07587b087f71ddafa08242d47b",
+      "ported_sha256": "e04a6d783a64a49a176d35747172b03c6971db070d7cad699339a8021813f26a",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WingRule.lean",
+      "original_sha256": "6fc33287d358a259d7a88d4d6e1b45c4ae20452695d3df0e6b83792043976b74",
+      "ported_sha256": "02844492cc8993a574e45cd3555970affe9def9595a63348c032528f11939b0d",
+      "method": "module visibility and deprecated aliases"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WinningMove.lean",
+      "original_sha256": "10234e214529a6bf59ae4081e5aea0ff247cc31801ae2cd0f20f86a6db232dde",
+      "ported_sha256": "afae0549d1523fbebe9bfb9302c67d8dbbcfab5437d97b037b7d79455bc806d8",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/WinningPolicy.lean",
+      "original_sha256": "963aeb09d1aeb58398faa05fa95531c5bb0f5b64e1acf5bc6528072cc4d6fe1f",
+      "ported_sha256": "44cdc0eefb8da4df3195d755d2719be8c843cb92a8a23a243c42b115598b96c1",
+      "method": "prior port: chess-history"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/Zone.lean",
+      "original_sha256": "268206ddf9ea08ac1a435f5f3155b13dbc4a41eb9eea7f37c0e359ede5a603dc",
+      "ported_sha256": "a80e0ec7e64e99ab701b58cf69bad90134c5ccb8845a8aa95ad07f08760b7578",
+      "method": "prior port: chess-history"
+    }
+  ],
+  "new_modules": [
+    {
+      "path": "ChessPerfectPlay/Chess5154/MarathonStatements.lean",
+      "sha256": "bce3a848fb0d8824c9956e300fc2f932c6a85b94d547b2cb10b5c3e45c314a66",
+      "method": "Exact statement and proof presentation wrapper"
+    },
+    {
+      "path": "ChessPerfectPlay/Chess5154/MarathonPublication.lean",
+      "sha256": "d2ecbb837f413e11753836dfb35fe8e9f6d20044455dbccbbe89947619b8706e",
+      "method": "Exact statement and proof presentation wrapper"
+    }
+  ],
+  "auxiliary": [
+    {
+      "path": "examples/marathon.pgn",
+      "original_path": "workstreams/W007-chess-5154/marathon.pgn",
+      "sha256": "aad87d379619cd5e1021bc8e8737dbd536278e66852280c266fd7ff452a27e2c"
+    },
+    {
+      "path": "examples/marathon.html",
+      "original_path": "workstreams/W007-chess-5154/marathon.html",
+      "sha256": "dd5de3999a6f73a16f92d4fcb399d9498c70b301ab8e0a90ee25f5ffb7ce132f"
+    },
+    {
+      "path": "scripts/marathon.py",
+      "original_path": "workstreams/W007-chess-5154/gardner/marathon.py",
+      "sha256": "859f7c16feb5f6b537a14e5e9a8f2439a62832275950b5c17520c3d6113b9479"
+    },
+    {
+      "path": "scripts/test-marathon.mjs",
+      "original_path": "workstreams/W007-chess-5154/gardner/test-marathon.mjs",
+      "sha256": "14bf1924889d9c1f3a5caf251effc498169b0aa3c89593a9cd1e3df09b2decd6",
+      "original_sha256": "7ca96cf4092c6e8f39e5fde67ccb1daed14894a5894b8ebb2f612c86be8d5b1b",
+      "method": "example path adaptation"
+    },
+    {
+      "path": "scripts/emit_marathon.py",
+      "original_path": "workstreams/W007-chess-5154/gardner/emit_marathon.py",
+      "sha256": "6eda08dd17742ba123b9302b889383fdeb5095fabfba8c2697bc31b64748dc2f"
+    }
+  ]
+}

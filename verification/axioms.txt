@@ -1,0 +1,6 @@
+PASS 133 modules, 4988 constants including 3041 theorem constants, dependencies #[propext, Classical.choice, Quot.sound]
+'Chess.Marathon.starting_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Marathon.longest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Marathon.lost_wins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Marathon.fixed_plan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Chess.Marathon.end_choices' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,6 @@
+PASS exact 60-ply opening and starting FEN: 1BB5/5ppp/rqkrp1nn/pppp4/PPPP4/RQKRP1NN/5PPP/1bb5 w - - 2 31
+PASS all 2247 legal full-army live plies; 2248 winning four-instruction attacks
+Reset schedule: [(148, 'f7f6'), (298, 'f6f5'), (448, 'f5f4'), (598, 'f4f3'), (748, 'h7h6'), (898, 'h6h5'), (1048, 'h5h4'), (1198, 'h4h3'), (1348, 'g7g6'), (1498, 'g6g5'), (1648, 'g5g4'), (1798, 'g4g3'), (1948, 'e6e5'), (2098, 'e5e4')]
+Maximum projected repetitions: 4
+Attack verification counts: {'attack_nodes': 22480, 'opponent_replies': 8992, 'checkmates': 4496}
+PASS final clock 149, claim available, Ne2# and Nh7 draw on clock 150

@@ -1,0 +1,2 @@
+PASS shortened compact circuit rejected
+PASS altered opening PGN rejected

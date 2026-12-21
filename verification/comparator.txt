@@ -1,0 +1,164 @@
+Local working directory: <EXPORT_DIR>
+Build completed successfully (9181 jobs).
+⚠ [9047/9048] Built Challenge (2.1s)
+warning: Challenge.lean:692:8: declaration uses `sorry`
+warning: Challenge.lean:696:8: declaration uses `sorry`
+warning: Challenge.lean:699:8: declaration uses `sorry`
+warning: Challenge.lean:702:8: declaration uses `sorry`
+warning: Challenge.lean:705:8: declaration uses `sorry`
+Build completed successfully (9048 jobs).
+158afc429db243c743553d164734ff44a632da6a3b83759a6c1588bd44d755fd  <EXPORT_DIR>/challenge.ndjson
+cd23b95cc377042ff8d6df805d97ceb2e70e7537ce07c8c5c8438bcc700d4366  <EXPORT_DIR>/solution.ndjson
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running con-ron kernel on solution
+con-ron: parse done: 7197 fold records — the file's 7196, 1 built-in prelude records synthesised; store 632362 expression, 114 level, 48656 name nodes t=0.101s (parse 0.101s)
+con-ron: install 0/7197 inductive Eq t=0.113s
+con-ron: install 100/7197 def Bool.decEq t=0.115s
+con-ron: install 200/7197 inductive Or t=0.127s
+con-ron: install 300/7197 def _private.Init.Data.Nat.Basic.0.Nat.add_comm.match_1_1 t=0.138s
+con-ron: install 400/7197 def Array.push t=0.234s
+con-ron: install 500/7197 def _private.Init.Prelude.0.Fin.eq_of_val_eq.match_1_1 t=0.235s
+con-ron: install 600/7197 def Classical.propDecidable t=0.236s
+con-ron: install 700/7197 def Chess.Marathon.opening t=0.238s
+con-ron: install 800/7197 theorem List.mem_append._simp_1 t=0.240s
+con-ron: install 900/7197 theorem _private.Init.Data.List.Perm.0.List.Perm.filterMap._simp_1_1 t=0.242s
+con-ron: install 1000/7197 theorem Bool.eq_false_of_ne_true t=0.243s
+con-ron: install 1100/7197 theorem and_imp t=0.244s
+con-ron: install 1200/7197 theorem Int.lt_irrefl t=0.245s
+con-ron: install 1300/7197 inductive Dvd t=0.245s
+con-ron: install 1400/7197 theorem _private.Init.Omega.IntList.0.Lean.Omega.IntList.dvd_gcd._simp_1_1 t=0.246s
+con-ron: install 1500/7197 theorem Int.add_sub_cancel t=0.247s
+con-ron: install 1600/7197 theorem Int.mul_le_mul_of_nonneg_left t=0.248s
+con-ron: install 1700/7197 def Lean.Omega.IntList.sub t=0.249s
+con-ron: install 1800/7197 theorem Nat.right_eq_add._simp_1 t=0.250s
+con-ron: install 1900/7197 theorem List.elem_eq_true_of_mem t=0.253s
+con-ron: install 2000/7197 def Finset.map t=0.254s
+con-ron: install 2100/7197 theorem Multiset.coe_nodup._simp_1 t=0.256s
+con-ron: install 2200/7197 theorem Finset.mem_sigma._simp_1 t=0.257s
+con-ron: install 2300/7197 def Chess.Exec.afterBoard.match_3 t=0.258s
+con-ron: install 2400/7197 def Std.Packages.PreorderOfLEArgs.lt._autoParam t=0.260s
+con-ron: install 2500/7197 theorem Decidable.not_not._simp_1 t=0.262s
+con-ron: install 2600/7197 theorem iff_def t=0.263s
+con-ron: install 2700/7197 theorem Std.Symm.symm t=0.264s
+con-ron: install 2800/7197 def Function.Injective.preorder t=0.266s
+con-ron: install 2900/7197 theorem Classical.not_imp t=0.266s
+con-ron: install 3000/7197 inductive CommMonoidWithZero t=0.268s
+con-ron: install 3100/7197 def MulOne.toOne t=0.273s
+con-ron: install 3200/7197 def _private.Init.PropLemmas.0.exists_prop.match_1_3 t=0.274s
+con-ron: install 3300/7197 theorem List.nodup_singleton t=0.275s
+con-ron: install 3400/7197 inductive Std.Identity t=0.276s
+con-ron: install 3500/7197 theorem Lean.Data.AC.Context.sort_loop_nonEmpty t=0.278s
+con-ron: install 3600/7197 theorem Int.Internal.Linear.Poly.insert.induct_unfolding t=0.279s
+con-ron: install 3700/7197 theorem InvImage.accessible t=0.283s
+con-ron: install 3800/7197 theorem _private.Init.Data.Nat.Internal.Linear.0.Nat.Internal.Linear.Poly.cancelAux.match_1.eq_2 t=0.284s
+con-ron: install 3900/7197 def Lean.Grind.Ring.intCast t=0.285s
+con-ron: install 4000/7197 theorem Lean.Grind.Ring.intCast_nat_add t=0.286s
+con-ron: install 4100/7197 theorem Lean.Grind.CommRing.Poly.combine.go.induct_unfolding t=0.287s
+con-ron: install 4200/7197 theorem _private.Init.Grind.Ring.CommSolver.0.Lean.Grind.CommRing.eq_of_blt_false t=0.288s
+con-ron: install 4300/7197 theorem Int.zero_le_neg_iff t=0.289s
+con-ron: install 4400/7197 theorem _private.ChessPerfectPlay.Chess5154.WingFrame.0.Chess.Small.Wing.Minor.misses._simp_1_1 t=0.289s
+con-ron: install 4500/7197 theorem List.exists_perm_sublist t=0.293s
+con-ron: install 4600/7197 theorem Finset.insert_eq_self._simp_1 t=0.296s
+con-ron: install 4700/7197 theorem Nat.rel_of_forall_rel_succ_of_le_of_lt t=0.298s
+con-ron: install 4800/7197 theorem Nat.pred_le_iff t=0.299s
+con-ron: install 4900/7197 theorem Lean.Omega.Int.ofNat_mul_nonneg t=0.300s
+con-ron: install 5000/7197 theorem Chess.Pack.ep_inj t=0.301s
+con-ron: install 5100/7197 def AddRightCancelMonoid.toAddMonoid t=0.302s
+con-ron: install 5200/7197 def Prop.partialOrder t=0.303s
+con-ron: install 5300/7197 def _private.Mathlib.Order.Defs.PartialOrder.0.le_antisymm_iff.match_1_1 t=0.305s
+con-ron: install 5400/7197 theorem Finset.mem_inter t=0.306s
+con-ron: install 5500/7197 theorem List.Nodup.notMem t=0.308s
+con-ron: install 5600/7197 theorem Int.instLawfulOrderLT t=0.309s
+con-ron: install 5700/7197 theorem Multiset.nodup_dedup t=0.310s
+con-ron: install 5800/7197 theorem Fin.image_succAbove_univ t=0.311s
+con-ron: install 5900/7197 theorem isCompl_compl t=0.312s
+con-ron: install 6000/7197 theorem Trunc.nonempty t=0.313s
+con-ron: install 6100/7197 theorem _private.ChessPerfectPlay.Chess5154.Recall.0.Chess.Sequence.distance._proof_1_2 t=0.314s
+con-ron: install 6200/7197 def Chess.Bits.on t=0.316s
+con-ron: install 6300/7197 theorem Chess.fallback_legal t=0.317s
+con-ron: install 6400/7197 def _private.Mathlib.Data.Nat.Find.0.Nat.wf_lbp.match_1_3 t=0.318s
+con-ron: install 6500/7197 theorem Chess.Threat.lower t=0.319s
+con-ron: install 6600/7197 theorem _private.ChessPerfectPlay.Chess5154.Score.0.Chess.Score.own_bound._proof_1_1 t=0.320s
+con-ron: install 6700/7197 theorem Chess.Threat.rank.eq_1 t=0.321s
+con-ron: install 6800/7197 theorem _private.ChessPerfectPlay.Chess5154.Bits.0.Chess.Bits.cell_index._simp_1_3 t=0.322s
+con-ron: install 6900/7197 def _private.Init.Data.Nat.Bitwise.Lemmas.0.Nat.eq_of_testBit_eq.match_1_1 t=0.322s
+con-ron: install 7000/7197 def Chess.Small.Wing.Run.s3 t=0.323s
+con-ron: install 7100/7197 theorem add_lt_add_iff_right._simp_1 t=0.323s
+con-ron: install done: 7197/7197 declarations installed, 6855 checks pending; store 716180 expression (716180 persistent), 391 level, 49200 name nodes t=0.324s (install 0.223s)
+con-ron: check 100/6855 definition _private.Init.Prelude.0.noConfusion_of_Nat.aux.match_1_1 t=0.325s
+con-ron: check 200/6855 theorem Decidable.em t=0.326s
+con-ron: check 300/6855 theorem _private.Init.Data.Nat.Bitwise.Basic.0.Nat.bitwise._unary._proof_1 t=0.327s
+con-ron: check 400/6855 theorem Or.resolve_left t=0.327s
+con-ron: check 500/6855 definition instDecidableIff.match_1 t=0.327s
+con-ron: check 600/6855 theorem Chess.Marathon.index._proof_1 t=0.328s
+con-ron: check 700/6855 theorem List.append_assoc t=0.329s
+con-ron: check 800/6855 theorem imp_self._simp_1 t=0.330s
+con-ron: check 900/6855 definition Lean.Omega.LowerBound t=0.331s
+con-ron: check 1000/6855 theorem Nat.add_sub_add_right t=0.332s
+con-ron: check 1100/6855 definition Option.getD.match_1 t=0.334s
+con-ron: check 1200/6855 theorem Int.neg_mul_eq_mul_neg t=0.335s
+con-ron: check 1300/6855 theorem Int.negSucc_mul_negOfNat t=0.337s
+con-ron: check 1400/6855 theorem Int.le_of_sub_nonneg t=0.339s
+con-ron: check 1500/6855 theorem Lean.Omega.Constraint.sat'.eq_1 t=0.341s
+con-ron: check 1600/6855 definition Array.size t=0.343s
+con-ron: check 1700/6855 theorem exists_eq_left t=0.345s
+con-ron: check 1800/6855 definition Equiv.left_inv._autoParam t=0.347s
+con-ron: check 1900/6855 definition Fintype.ofEquiv t=0.348s
+con-ron: check 2000/6855 theorem Finset.sigma._proof_1 t=0.350s
+con-ron: check 2100/6855 definition Fin.succ t=0.351s
+con-ron: check 2200/6855 theorem Bool.decide_or t=0.352s
+con-ron: check 2300/6855 theorem Std.LawfulOrderLeftLeaningMin.of_eq t=0.353s
+con-ron: check 2400/6855 theorem _private.Init.Data.Order.Lemmas.0.Std.not_lt_iff_not_le_or_ge._simp_1_1 t=0.354s
+con-ron: check 2500/6855 theorem Std.min_eq_ite t=0.354s
+con-ron: check 2600/6855 theorem inf_le_right t=0.355s
+con-ron: check 2700/6855 theorem Lean.Grind._simp_1 t=0.356s
+con-ron: check 2800/6855 definition CommMonoidWithZero.toZero t=0.357s
+con-ron: check 2900/6855 theorem Nat.instSemiring._proof_3 t=0.358s
+con-ron: check 3000/6855 definition Multiset.decidableDexistsMultiset.match_3 t=0.361s
+con-ron: check 3100/6855 theorem Chess.Exec.instDecidableIsCastling._proof_1 t=0.362s
+con-ron: check 3200/6855 definition Lean.Data.AC.Context.arbitrary t=0.363s
+con-ron: check 3300/6855 theorem Int.Internal.Linear.Poly.denote'_go_eq_denote t=0.367s
+con-ron: check 3400/6855 theorem Lean.Grind.Semiring.ofNat_succ t=0.370s
+con-ron: check 3500/6855 definition Nat.Internal.Linear.Poly.norm t=0.371s
+con-ron: check 3600/6855 definition Lean.Grind.CommRing.Poly.combine.go._f t=0.376s
+con-ron: check 3700/6855 theorem Lean.Grind.Ring.toAddCommGroup._proof_1 t=0.378s
+con-ron: check 3800/6855 theorem _private.Init.Data.Int.LemmasAux.0.Int.blt'_eq_false._simp_1_1 t=0.385s
+con-ron: check 3900/6855 theorem Lean.Grind.CommRing.Poly.denote_combine t=0.390s
+con-ron: check 4000/6855 definition Int.instLinearOrder t=0.392s
+con-ron: check 4100/6855 theorem Chess.Small.Wing.Same.clear t=0.399s
+con-ron: check 4200/6855 definition List.erase_of_not_mem._f t=0.416s
+con-ron: check 4300/6855 theorem Multiset.Nodup.mem_erase_iff t=0.421s
+con-ron: check 4400/6855 theorem le_of_not_gt t=0.425s
+con-ron: check 4500/6855 theorem LE.le.trans_eq t=0.429s
+con-ron: check 4600/6855 theorem add_pos_iff t=0.435s
+con-ron: check 4700/6855 theorem Chess.Pack.rights_lo t=0.477s
+con-ron: check 4800/6855 theorem List.Vector.inductionOn._proof_9 t=0.568s
+con-ron: check 4900/6855 theorem Pi.instDistribLattice._proof_1 t=0.571s
+con-ron: check 5000/6855 theorem inf_sup_left t=0.575s
+con-ron: check 5100/6855 theorem _private.Mathlib.Data.Finset.Lattice.Basic.0.Finset.instDistribLattice._simp_3 t=0.588s
+con-ron: check 5200/6855 definition _private.Init.Data.List.Sublist.0.List.sublist_append_right.match_1_1 t=0.597s
+con-ron: check 5300/6855 theorem Ordering.isEq_iff_eq_eq t=0.604s
+con-ron: check 5400/6855 definition Fin.castLE t=0.613s
+con-ron: check 5500/6855 theorem _private.Mathlib.Data.Finset.BooleanAlgebra.0.Finset.compl_erase._simp_1_1 t=0.620s
+con-ron: check 5600/6855 theorem _private.Mathlib.Data.Finset.Basic.0.Finset.filter_cons._proof_1_2 t=0.624s
+con-ron: check 5700/6855 theorem List.findIdx.go.eq_def t=0.631s
+con-ron: check 5800/6855 theorem _private.ChessPerfectPlay.Chess5154.WingFresh.0.Chess.Small.Wing.Run.armies._proof_2 t=0.986s
+con-ron: check 5900/6855 definition Nat.instAndOp t=1.044s
+con-ron: check 6000/6855 theorem _private.ChessPerfectPlay.Chess5154.Stamp.0.Chess.History.mem_stale._proof_1_4 t=1.067s
+con-ron: check 6100/6855 theorem Chess.Exec.Protected.zero t=1.098s
+con-ron: check 6200/6855 theorem Chess.Table.edge_same t=1.131s
+con-ron: check 6300/6855 theorem _private.ChessPerfectPlay.Chess5154.Score.0.Chess.Score.back_neg._proof_1_6 t=1.212s
+con-ron: check 6400/6855 theorem _private.Init.Data.Nat.Bitwise.Basic.0.PSigma.casesOn._arg_pusher t=1.299s
+con-ron: check 6500/6855 theorem Lean.Grind.Bool.ne_of_eq_true_of_eq_false t=1.319s
+con-ron: check 6600/6855 theorem Nat.two_pow_pos t=1.393s
+con-ron: check 6700/6855 theorem Chess.Small.Wing.Run.stretch9 t=6.056s
+con-ron: check 6800/6855 definition Chess.Marathon.attackMoves t=7.614s
+con-ron: check done: 6855/6855 t=11.771s (check 11.447s)
+con-ron: done: parse 0.101s, install 0.223s, check 11.447s, 4 workers t=11.771s
+con-ron: accepted 7196 declarations (--verified)
+con-ron kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

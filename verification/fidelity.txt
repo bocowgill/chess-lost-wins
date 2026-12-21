@@ -1,0 +1,3 @@
+5 exact targets, 715 lines, 27927 bytes
+PASS 131 W007 modules and two exact presentation wrappers, witnesses and Challenge limits
+PASS original inventory and exact port transformations

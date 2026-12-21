@@ -1,0 +1,4 @@
+W007 administrative baseline .co-math/workstream-registry.json recorded before W008
+W007 administrative baseline goals.md recorded before W008
+PASS W007-chess-5154 1041 snapshot entries
+PASS W008-strategy-transfer 184 snapshot entries
