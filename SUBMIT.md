@@ -4,13 +4,13 @@ Suggested public repository `bocowgill/chess-lost-wins`.
 Registry title **A sharp maximum of 2,247 consecutive lost wins in chess**.
 The Comparator configuration is `comparator.json`.
 
-1. The author reviews the exact theorem statements in [Challenge.lean](Challenge.lean),
+1. The author confirmed review of this distinct result and responsibility
+   as author and maintainer. See [Challenge.lean](Challenge.lean),
    the [research note](research-note.md), [novelty audit](novelty-audit.md),
-   and [verification report](verification/REPORT.md). Seek confirmation
-   from the author for the author-reviewed status of this distinct result.
-2. After authorization, publish the curated standalone source, including
-   the explicit provenance and primary-source audit. Record the exact public commit SHA, preserve the proof hash
-   manifest, and exclude build caches and private state.
+   and [verification report](verification/REPORT.md).
+2. The author authorized publication of the curated standalone source
+   on GitHub. Preserve the proof hash manifest and exclude build caches
+   and private state. Palomar submission requires separate authorization.
 3. Verify the current [contribution policy](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md),
    [toolchain minimum](https://raw.githubusercontent.com/PalomarRegistry/PalomarSubmission/main/toolchains.json)
    and [agent protocol](https://submit.palomar-registry.org/llms.txt).
@@ -31,5 +31,4 @@ The Comparator configuration is `comparator.json`.
    from editorial acceptance and public registration.
 
 The complete local proof and metadata checks are recorded in
-[verification/REPORT.md](verification/REPORT.md). The present scope is
-local preparation and no GitHub or Palomar intake action has been taken.
+[verification/REPORT.md](verification/REPORT.md). Palomar intake authorization remains pending.

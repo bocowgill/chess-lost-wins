@@ -1,9 +1,10 @@
 # Standalone verification report
 
-Prepared 2026-12-21 for the proposed repository
-`bocowgill/chess-lost-wins`. No publication or hosted verification
-has occurred. The standalone project isolates the W007 result on
-consecutive lost wins, with two presentation wrappers.
+Prepared 2026-12-21 for the standalone repository
+`bocowgill/chess-lost-wins`. The responsible author confirmed review
+and authorized GitHub publication. Hosted Palomar verification remains
+pending. The standalone project isolates the W007 result on consecutive
+lost wins, with two presentation wrappers.
 
 ## Exact results
 
@@ -78,4 +79,6 @@ The curated files and the proof inputs are bound by
 `verification/final-package.sha256` and
 `verification/verified-proof.sha256`.
 
-Metadata remains self-assessed pending the responsible author's review.
+Metadata is author-reviewed. Bo Cowgill confirmed his review of this
+standalone result and responsibility as author and maintainer. The
+structured metadata identifies the predecessor W007 source inventory.

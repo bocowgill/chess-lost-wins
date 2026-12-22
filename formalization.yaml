@@ -89,6 +89,12 @@ related_formalizations:
   relationship: builds-on
   note: Uses chess definitions extracted at revision a570f2e4e3d46b70799ce468c28a3bb333984a13,
     with statement comparison at 5ebc781ab34b862f202b996b41ee51fa8b4a2c1e.
+- id: urn:sha256:e012ebbd12f246ea85333bbeed6fef4a44e76593ef843d694d640efb60fe1fec
+  relationship: adapts
+  note: The author's earlier W007 chess-perfect-play development is identified by the SHA-256 of its preserved
+    source inventory. The standalone package ports 131 pinned W007 Lean modules and adds two exact presentation
+    modules for the starting history, extremum, winning instruction lists and endpoint results.
+    The original and ported file hashes are recorded in source-provenance.json.
 status:
   scope: >
     The fixed legal sixty-ply history and segments that retain sixteen pieces
@@ -167,10 +173,12 @@ fidelity:
     fixed move instructions and endpoint choices. The original PGN and compact
     schedule are checked against one another. See source-provenance.json.
 review:
-  status: self-assessed
+  status: author-reviewed
   reviewers:
+  - Bo Cowgill (responsible author and maintainer)
   - OpenAI Codex (local self-assessment)
-  notes: Author review for this standalone entry has yet to be confirmed.
+  notes: Bo Cowgill confirmed review of the 2,247 lost-wins result and responsibility as author and maintainer.
+    This author review covers the exact standalone result and its stated scope.
 acknowledgements: We credit David Silverman's chess variant as described by
   Kirill Kryukov, prior long-game constructions, and the Formal Conjectures,
   Lean and Mathlib contributors.
